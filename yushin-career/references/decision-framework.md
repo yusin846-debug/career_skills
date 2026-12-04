@@ -42,7 +42,7 @@ Do not treat a preferred qualification as mandatory. Do not dismiss a mandatory 
 
 ## 4. Weighted score
 
-Score each dimension from 0 to 5 and calculate `score / 5 × weight`.
+Use the score to rank opportunities for the user's time. Assess the decisive hiring requirement separately using direct, transferable, or unconfirmed evidence. Express screening prospects qualitatively unless comparable outcome data supports a calibrated estimate. For a priority comparison, score each dimension from 0 to 5 and calculate `score / 5 × weight`.
 
 | Dimension | Weight | Question |
 |---|---:|---|
@@ -60,7 +60,7 @@ Interpretation:
 - **55–64:** stretch application only when upside justifies the work;
 - **below 55:** deprioritize.
 
-State the major assumptions behind the score. False precision is worse than an honest range.
+State the major assumptions behind the score. Report material evidence gaps beside the total, including those that override the ranking.
 
 ## 5. Required risk diagnosis
 

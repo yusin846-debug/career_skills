@@ -121,7 +121,7 @@ Prepare evidence for:
 
 Do not submit until all applicable gates pass:
 
-- at least four of the five most important job requirements are visible in the first page or primary application answers;
+- a reader new to the candidate can identify the target responsibility and one personal decision with an attributable outcome from the first page or primary application answers;
 - every published number has scope, period, denominator, and ownership;
 - the first three minutes of an interview can explain both **why move** and **why stay**;
 - overqualification, direct-experience, and retention risks are answered;

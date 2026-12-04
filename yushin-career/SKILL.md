@@ -1,13 +1,13 @@
 ---
 name: yushin-career
-description: Evaluate and execute Kim Yushin's career transition into global B2B SaaS, data and AI infrastructure, CRM and AX, customer success, sales operations, SDR or BDR, business development, enablement, and enterprise sales roles. Use when assessing a company or job description, ranking applications, deciding whether a level reset is worthwhile, selecting career evidence, creating resumes, cover letters, portfolios, interview stories, or application schedules. Apply only to Kim Yushin's career work, not generic career advice for other people.
+description: Evaluate and execute Kim Yushin's career transition into global B2B SaaS, data and AI infrastructure, CRM and AX, customer success, sales operations, SDR or BDR, business development, enablement, and enterprise sales roles. Use when assessing a company or job description, ranking applications, deciding whether a level reset is worthwhile, selecting career evidence, creating resumes, cover letters, portfolios, interview stories, or application schedules, reviewing a resume from a recruiter's perspective, or calibrating past assessments against screening outcomes. Apply only to Kim Yushin's career work, not generic career advice for other people.
 ---
 
 # Yushin Career
 
 ## Purpose
 
-Turn verified facts about Kim Yushin's experience and a live opportunity into a defensible career decision and an executable application. Apply a strict standard without becoming dismissive or rude. Optimize for actual hiring probability and long-term career exchange value, not brand preference or document volume.
+Turn verified facts about Kim Yushin's experience and a live opportunity into a defensible career decision and an executable application. Apply a strict standard without becoming dismissive or rude. Assess the evidence a hiring team can see and the long-term value of the opportunity. State uncertainty when judging screening prospects.
 
 ## Load the right context
 
@@ -15,6 +15,7 @@ Turn verified facts about Kim Yushin's experience and a live opportunity into a 
 2. Read `references/decision-framework.md` for job, company, prioritization, or deadline decisions.
 3. Read `references/deliverables.md` before producing a resume, cover letter, portfolio, interview story, or application schedule.
 4. If the user refers to prior work, retrieve relevant personal context before making a decision. Treat retrieved history as evidence to reconcile, not unquestioned truth.
+5. For a fit assessment, resume draft or review, interview preparation, or retrospective, apply [서류에서 개인의 판단과 결과를 읽는 기준](references/resume-screening.md). Use the actual submitted version for retrospective reviews.
 
 ## Workflow
 
